@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-swamp-base: #0a0f0a;
+  --color-swamp-surface: #111a11;
+  --color-swamp-card: #1a2a1a;
+  --color-swamp-hover: #2d4a2d;
+  --color-swamp-accent: #6abf6a;
+  --color-swamp-accent-muted: #4a7c4a;
+  --color-swamp-text: #e8f5e8;
+  --color-swamp-muted: #8fa88f;
+  --color-swamp-border: #2d4a3a;
+  --color-swamp-danger: #c0392b;
+}
